@@ -1,16 +1,25 @@
-## Hi there 👋
+# Mrick Fontaine
 
-<!--
-**Mrick-rt/Mrick-rt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en **BUT Réseaux & Télécommunications** (1re année) à l'**IUT de La Réunion**.
+Je construis mes bases en réseaux informatiques, en administration Linux et en cybersécurité. J'aime comprendre comment les machines se parlent, diagnostiquer une panne et automatiser les tâches répétitives.
 
-Here are some ideas to get you started:
+## Compétences
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Réseaux** : adressage IPv4, masques et sous-réseaux, passerelle et DNS, diagnostic (`ip`, `ping`, `traceroute`), brassage et câblage RJ45
+
+**Systèmes** : Linux (Debian) et Windows, Bash, système de fichiers, utilisateurs, groupes et droits d'accès, principe du moindre privilège, machines virtuelles
+
+**Automatisation et sécurité** : scripts Bash, hygiène informatique et bonnes pratiques de cybersécurité, traitement de données, comptes-rendus techniques
+
+## Travaux réalisés
+
+| Module | Travail |
+|---|---|
+| R1.01 Initiation aux réseaux | Configuration IP sous Linux, tests de connectivité et analyse du chemin des paquets |
+| R1.08 Systèmes d'exploitation | Six comptes en trois groupes, espaces personnels et partagés sous Linux et Windows |
+| SAÉ 1.01 Cybersécurité | Sensibilisation à l'hygiène informatique et aux bonnes pratiques |
+
+## Contact
+
+Ouvert aux stages en réseaux, systèmes ou support informatique.
+mrick.fontaine@rt-iut.re · La Réunion
